@@ -1,0 +1,37 @@
+---
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import HeroText from '~/components/widgets/HeroText.astro';
+import Button from '~/components/ui/Button.astro';
+---
+
+<WidgetWrapper>
+  <HeroText title="Start a registry [get started]" />
+  <div
+    class="flex flex-col max-w-4xl mx-auto rounded-lg backdrop-blur-sm border border-gray-200 dark:border-gray-700 bg-[var(--aw-color-bg-page)] shadow-sm p-4 sm:p-6 lg:p-8 w-full"
+  >
+    <form>
+      <label for="name">Name</label>
+      <div class="relative">
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="GateLink.daksha-rc.in"
+          class="py-3 px-4 block w-full text-md rounded-2xg border border-gray-200 dark:border-gray-700 bg-white dark:bg-slate-900 pr-24"
+        />
+      </div>
+    </form>
+    <label for="textarea"> Description </label>
+
+    <textarea
+      id="textarea"
+      name="message"
+      rows="4"
+      placeholder="A visitor management app where residents approve visitors, issue them digital passes, and gatekeepers verify these passes at entry. Admins invite residents to register and onboard gatekeepers to manage building security."
+      class="py-3 px-4 block w-full text-md rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-slate-900"
+    ></textarea>
+    <div class="mt-10 grid">
+      <Button variant="primary" type="submit"> Create my registry </Button>
+    </div>
+  </div>
+</WidgetWrapper>

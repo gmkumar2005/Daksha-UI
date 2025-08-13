@@ -1,0 +1,51 @@
+---
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import Features2 from '~/components/widgets/Features2.astro';
+
+const { heroTitle = 'Summary' } = Astro.props;
+---
+
+<WidgetWrapper>
+  <Features2
+    title={heroTitle}
+    subtitle="Six entities are found for your domain."
+    columns={2}
+    items={[
+      {
+        title: 'Admin',
+        description:
+          'The Admin is a privileged user responsible for managing gatekeepers and onboarding residents into the gatepass system. This entity typically has elevated permissions and access to configuration workflows.',
+        icon: 'tabler:user-check',
+      },
+      {
+        title: 'Gatekeeper',
+        description:
+          'The Gatekeeper is responsible for validating access credentials—QR codes or digital IDs—of residents and visitors at entry points. This role can be fulfilled by a human security personnel or an automated gate system equipped with scanning capabilities.',
+        icon: 'tabler:building-pavilion',
+      },
+      {
+        title: 'Reisdent',
+        description: `The Resident is a verified individual who lives within the gated community and interacts with the gatepass system to manage personal access and authorize visitor entries. Each resident is linked to a specific unit or household and onboarded by an Admin. Their role extends beyond passive access—they actively configure visitor credentials, provide contextual visit details, and manage parking preferences.`,
+        icon: 'tabler:users',
+      },
+      {
+        title: 'Visitor',
+        description:
+          'The Visitor is a temporary guest invited by a Resident to enter the gated premises. To gain access, the visitor must present a valid QR code at the gate, which is scanned and verified by a Gatekeeper (human or automated). The QR code contains embedded metadata such as visit timing, purpose, and parking requirements.',
+        icon: 'tabler:user',
+      },
+      {
+        title: 'Visitor Pass [Credentials]',
+        description:
+          'The Visitor Pass is a time-bound, digitally generated credential—typically in the form of a QR code—issued by a Resident to authorize a visitor’s entry into the gated premises. It encapsulates essential metadata such as visit timing, purpose, vehicle details, and parking requirements. The pass is scanned at the gate by a Gatekeeper (human or automated) to validate access.',
+        icon: 'tabler:qrcode',
+      },
+      {
+        title: 'Unit',
+        description:
+          'The Unit (also referred to as a Flat) represents a physical residential space within a gated community. Each unit is uniquely identified and can be associated with one or more residents. It serves as the anchor point for visitor authorization, parking allocation, and administrative mapping.',
+        icon: 'tabler:building-store',
+      },
+    ]}
+  />
+</WidgetWrapper>

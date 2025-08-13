@@ -1,0 +1,54 @@
+<style is:inline>
+  :root {
+    /* Typography */
+    --aw-font-sans: 'IBM Plex Sans Variable', sans-serif;
+    --aw-font-serif: 'Georgia', serif;
+    --aw-font-heading: 'IBM Plex Sans Variable', sans-serif;
+
+    /* Primary Palette from Logo */
+    --aw-color-primary: rgb(37, 99, 235); /* Tech blue */
+    --aw-color-secondary: rgb(107, 114, 128); /* Steel gray */
+    --aw-color-accent: rgb(17, 24, 39); /* Deep black-blue */
+
+    /* Text Colors */
+    --aw-color-text-heading: rgb(31, 41, 55); /* Charcoal */
+    --aw-color-text-default: rgb(55, 65, 81); /* Slate */
+    --aw-color-text-muted: rgb(113, 128, 150); /* Muted steel */
+
+    /* Backgrounds */
+    --aw-color-bg-page: rgb(245, 247, 250); /* Light gray-blue */
+    --aw-color-bg-page-dark: rgb(17, 24, 39); /* Deep black-blue */
+
+    /* Selection */
+    ::selection {
+      background-color: rgb(37, 99, 235); /* Blue highlight */
+      color: white;
+    }
+  }
+
+  .dark {
+    /* Typography remains consistent */
+    --aw-font-sans: 'IBM Plex Sans Variable', sans-serif;
+    --aw-font-serif: 'Georgia', serif;
+    --aw-font-heading: 'IBM Plex Sans Variable', sans-serif;
+
+    /* Dark Mode Colors */
+    --aw-color-primary: rgb(147, 197, 253); /* Soft blue */
+    --aw-color-secondary: rgb(156, 163, 175); /* Light steel */
+    --aw-color-accent: rgb(255, 255, 255); /* White for contrast */
+
+    /* Text Colors */
+    --aw-color-text-heading: rgb(245, 247, 250); /* Light gray-blue */
+    --aw-color-text-default: rgb(229, 231, 235); /* Pale slate */
+    --aw-color-text-muted: rgb(156, 163, 175); /* Muted gray */
+
+    /* Background */
+    --aw-color-bg-page: rgb(17, 24, 39); /* Deep dark background */
+
+    /* Selection */
+    ::selection {
+      background-color: rgb(147, 197, 253); /* Soft blue highlight */
+      color: black;
+    }
+  }
+</style>

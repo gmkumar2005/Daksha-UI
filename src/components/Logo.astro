@@ -1,0 +1,16 @@
+---
+import { SITE } from 'astrowind:config';
+import Image from '~/components/common/Image.astro';
+// const logoImg = '~/assets/images/Daksha-RC-Logo.png';
+// const logoBlueImg = '~/assets/images/Daksha-RC-Logo-blue.png';
+const logoBlueTransperentImg = '~/assets/images/Daksha-RC-Logo-Blue-transperent.png';
+---
+
+<span
+  class="self-center ml-2 rtl:ml-0 rtl:mr-2 text-2xl md:text-xl font-bold text-gray-900 whitespace-nowrap dark:text-white"
+>
+  <div style={{ display: 'flex', alignItems: 'center' }}>
+    <Image src={logoBlueTransperentImg} alt="Google Play Image" width={75} />
+    <span style={{ marginLeft: 8 }}>{SITE?.name}</span>
+  </div>
+</span>

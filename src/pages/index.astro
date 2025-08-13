@@ -1,0 +1,81 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Steps from '~/components/widgets/Steps.astro';
+import Headline from '~/components/ui/Headline.astro';
+import Button from '~/components/ui/Button.astro';
+
+const metadata = {
+  title: 'Daksha-RC immutable registries',
+  ignoreTitleTemplate: true,
+};
+// const riseImg = '~/assets/images/artem-stoliar-VPbGpIjqP7U-unsplash.jpg';
+const nasaImg = '~/assets/images/nasa-dCgbRAQmTQA-unsplash.jpg';
+---
+
+<Layout metadata={metadata}>
+  <Headline title="Simplest Registry scales with you" subtitle="Immutable Tamper proof low code" />
+  <!--<div class="flex flex-col max-w-5xl mx-auto rounded-lg backdrop-blur-sm border border-gray-200 dark:border-gray-700 bg-white dark:bg-slate-900 shadow-sm p-4 sm:p-6 lg:p-8 w-full">-->
+  <div
+    class="flex flex-col max-w-4xl mx-auto rounded-lg backdrop-blur-sm border border-gray-200 dark:border-gray-700 bg-[var(--aw-color-bg-page)] shadow-sm p-4 sm:p-6 lg:p-8 w-full"
+  >
+    <form>
+      <label for="name">Name</label>
+      <div class="relative">
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Tell us the name of your registry"
+          class="py-3 px-4 block w-full text-md rounded-2xg border border-gray-200 dark:border-gray-700 bg-white dark:bg-slate-900 pr-24"
+        />
+
+        <div class="absolute inset-y-0 right-0 flex items-center justify-center h-full pr-3 pointer-events-none">
+          <span class="text-gray-500 dark:text-gray-400">daksha-rc.in</span>
+        </div>
+      </div>
+
+      <div class="mt-10 grid">
+        <Button variant="primary" type="submit"> Create my registry </Button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Steps Widget ****************** -->
+
+  <Steps
+    title="Get your Registry-Credentials app up and running in no time."
+    items={[
+      {
+        title: 'Start: <span class="font-medium"> Initiate Your App and Define Its Structure</span>',
+        description:
+          'Kickstart with Daksha-RC ! Quickly define your registry name and app purpose. Daksha-RC uses AI to draft your data model and app screens for review. ' +
+          'This initial setup sparks the creation of a tailored app foundation that captures your unique registry needs.',
+        icon: 'tabler:package',
+      },
+      {
+        title: 'Sustain:  <span class="font-medium">Visually refine your app</span>',
+        description:
+          'Easily refine and preview your app’s data structure and UI with version-controlled updates. ' +
+          'Your continuous improvements ensure the app grows perfectly aligned with your evolving requirements.',
+        icon: 'tabler:home-edit',
+      },
+      {
+        title: 'Trust: <span class="font-medium">Secure interactions</span>',
+        description:
+          'Define roles, relationships, and permissions to control who can access and manage what within your app. ' +
+          'This gives secure, clear, and auditable access governance that protects your data and enforces accountability.',
+        icon: 'tabler:lock-check',
+      },
+      {
+        title: 'Announce!: <span class="font-medium">Publish your app</span>',
+        description:
+          'Publish your app updates with notifications and preview options to keep everyone informed. SEO and Analytics is inbuilt',
+        icon: 'tabler:check',
+      },
+    ]}
+    image={{
+      src: nasaImg,
+      alt: 'Steps image',
+    }}
+  />
+</Layout>
